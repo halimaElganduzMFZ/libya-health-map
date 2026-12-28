@@ -12,6 +12,17 @@ I developed the Flutter interface and built a separate PHP API and MySQL databas
 | --- | --- | --- |
 | ![Guest home](screenshots/03-guest-home.png) | ![Service categories](screenshots/04-home-categories.png) | ![Advanced search](screenshots/06-advanced-search.png) |
 
+| Facility directory | Search filters | Facility details |
+| --- | --- | --- |
+| ![Facility directory](screenshots/05-facilities.png) | ![Search filters](screenshots/07-search-filters.png) | ![Facility details](screenshots/10-facility-details.png) |
+
+| Clinic calendar | Doctor profile | Booking form |
+| --- | --- | --- |
+| ![Clinic calendar](screenshots/11-clinic-calendar.png) | ![Doctor profile](screenshots/13-doctor-profile.png) | ![Booking form](screenshots/17-booking-form.png) |
+
+The screenshots use sample data.
+
+
 Electronic payments and bank-transfer integration with a financial provider remain future work.
 
 [View my portfolio](https://www.halimaelganduz.ly/)
